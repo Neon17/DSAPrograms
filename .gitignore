@@ -197,7 +197,13 @@
 !/systemDesign/*.c
 !/systemDesign/*.gitignore
 
+!/codeforces/900RatedProblems
+/codeforces/900RatedProblems/*
+!/codeforces/900RatedProblems/*.cpp
+!/codeforces/900RatedProblems/*.c
+!/codeforces/900RatedProblems/*.gitignore
+
 !/**/README.md
 !/**/readme.md
-!/todo.md
-!/leetcode_stats.md
+/todo.md
+/leetcode_stats.md
